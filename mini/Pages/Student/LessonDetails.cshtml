@@ -1,0 +1,84 @@
+﻿@page "/student/class/{classroomId}/lesson/{lessonId}"
+@model LmsMini.WebApp.Pages.Student.LessonDetailsModel
+@{
+    ViewData["Title"] = Model.Lesson?.Title ?? "Chi tiết bài giảng";
+}
+
+<div class="container-fluid pt-4 fade-up">
+    @if (Model.Lesson != null)
+    {
+        <div class="mb-4">
+            <a asp-page="/Student/ClassDetails" asp-route-id="@Model.Lesson.ClassroomID" class="btn btn-secondary btn-sm btn-modern">
+                <i class="fas fa-arrow-left me-2"></i> Quay lại lớp học
+            </a>
+        </div>
+
+        <div class="card shadow-medium border-0 rounded-lg">
+            <div class="card-header bg-white py-3 border-bottom">
+                <h2 class="h4 mb-0 text-primary-default fw-bold">@Model.Lesson.Title</h2>
+                <small class="text-muted">
+                    <i class="fas fa-clock me-1"></i> Đăng ngày: @(Model.Lesson.CreatedAt?.ToString("dd/MM/yyyy HH:mm") ?? "N/A")
+                </small>
+            </div>
+
+            <div class="card-body p-4">
+                <div class="lesson-content mb-5">
+                    <h5 class="fw-bold text-text-medium mb-3">Nội dung</h5>
+                    <div class="p-3 bg-light rounded border">
+                        @if (!string.IsNullOrWhiteSpace(Model.Lesson.Content))
+                        {
+                            <p style="white-space: pre-wrap;">@Model.Lesson.Content</p>
+                        }
+                        else
+                        {
+                            <p class="text-muted fst-italic">Không có nội dung mô tả.</p>
+                        }
+                    </div>
+                </div>
+
+                <div class="lesson-files">
+                    <h5 class="fw-bold text-text-medium mb-3">
+                        <i class="fas fa-paperclip me-2"></i> Tài liệu đính kèm (@(Model.Lesson.Files?.Count ?? 0))
+                    </h5>
+
+                    @if (Model.Lesson.Files != null && Model.Lesson.Files.Any())
+                    {
+                        <div class="list-group">
+                            @foreach (var file in Model.Lesson.Files)
+                            {
+                                <div class="list-group-item d-flex justify-content-between align-items-center">
+                                    <div class="d-flex align-items-center">
+                                        <div class="bg-primary-light text-white rounded p-2 me-3">
+                                            <i class="fas fa-file-alt"></i>
+                                        </div>
+                                        <span class="fw-semibold">@file.FileName</span>
+                                    </div>
+
+                                    <a asp-page-handler="DownloadFile"
+                                       asp-route-classroomId="@Model.Lesson.ClassroomID"
+                                       asp-route-fileId="@file.FilesId"
+                                       class="btn btn-sm btn-outline-primary btn-modern">
+                                        <i class="fas fa-download me-1"></i> Tải về
+                                    </a>
+                                </div>
+                            }
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="alert alert-info border-0 shadow-sm">
+                            <i class="fas fa-info-circle me-2"></i> Bài giảng này không có tài liệu đính kèm.
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-danger shadow-sm">
+            <i class="fas fa-exclamation-triangle me-2"></i> @Model.Message
+        </div>
+        <a asp-page="/Student/Classrooms" class="btn btn-primary btn-modern">Về trang chủ</a>
+    }
+</div>

@@ -1,0 +1,276 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\mini\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|c:\\users\\hp\\source\\repos\\mini\\mini\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|solutionrelative:mini\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|c:\\users\\hp\\source\\repos\\mini\\mini\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|solutionrelative:mini\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|c:\\users\\hp\\source\\repos\\mini\\mini\\pages\\students\\createstudent.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|solutionrelative:mini\\pages\\students\\createstudent.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|c:\\users\\hp\\source\\repos\\mini\\mini\\pages\\students\\createstudent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|solutionrelative:mini\\pages\\students\\createstudent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|c:\\users\\hp\\source\\repos\\mini\\mini\\mini.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|solutionrelative:mini\\mini.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|c:\\users\\hp\\source\\repos\\mini\\mini\\models\\createstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|solutionrelative:mini\\models\\createstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|c:\\users\\hp\\source\\repos\\mini\\mini\\models\\studentclassroom\\studentsubmitdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|solutionrelative:mini\\models\\studentclassroom\\studentsubmitdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|c:\\users\\hp\\source\\repos\\mini\\mini\\models\\classroom\\createclassroomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|solutionrelative:mini\\models\\classroom\\createclassroomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|c:\\users\\hp\\source\\repos\\mini\\mini\\pages\\classroom\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|solutionrelative:mini\\pages\\classroom\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|c:\\users\\hp\\source\\repos\\mini\\mini\\models\\classroom\\addmemberdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|solutionrelative:mini\\models\\classroom\\addmemberdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|c:\\users\\hp\\source\\repos\\mini\\mini\\pages\\classroom\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|solutionrelative:mini\\pages\\classroom\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|c:\\users\\hp\\source\\repos\\mini\\mini\\pages\\classroom\\models\\classroomvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|solutionrelative:mini\\pages\\classroom\\models\\classroomvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|c:\\users\\hp\\source\\repos\\mini\\mini\\models\\classroom\\classroomfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|solutionrelative:mini\\models\\classroom\\classroomfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|c:\\users\\hp\\source\\repos\\mini\\mini\\models\\classroom\\lessonviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D282F5BD-70E4-45DC-8F94-D2D2909F0F7C}|mini\\mini.csproj|solutionrelative:mini\\models\\classroom\\lessonviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 315,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "mini",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\mini\\mini\\mini.csproj",
+              "RelativeDocumentMoniker": "mini\\mini.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\mini\\mini\\mini.csproj",
+              "RelativeToolTip": "mini\\mini.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-02T18:47:31.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateStudent.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Pages\\Students\\CreateStudent.cshtml",
+              "RelativeDocumentMoniker": "mini\\Pages\\Students\\CreateStudent.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Pages\\Students\\CreateStudent.cshtml",
+              "RelativeToolTip": "mini\\Pages\\Students\\CreateStudent.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T18:43:09.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateStudent.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Pages\\Students\\CreateStudent.cshtml.cs",
+              "RelativeDocumentMoniker": "mini\\Pages\\Students\\CreateStudent.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Pages\\Students\\CreateStudent.cshtml.cs",
+              "RelativeToolTip": "mini\\Pages\\Students\\CreateStudent.cshtml.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAuwIUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:42:45.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\mini\\mini\\appsettings.json",
+              "RelativeDocumentMoniker": "mini\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\mini\\mini\\appsettings.json",
+              "RelativeToolTip": "mini\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T18:28:18.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateStudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Models\\CreateStudentDto.cs",
+              "RelativeDocumentMoniker": "mini\\Models\\CreateStudentDto.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Models\\CreateStudentDto.cs",
+              "RelativeToolTip": "mini\\Models\\CreateStudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:02:23.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Pages\\Classroom\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "mini\\Pages\\Classroom\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Pages\\Classroom\\Create.cshtml.cs",
+              "RelativeToolTip": "mini\\Pages\\Classroom\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:20:38.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Program.cs",
+              "RelativeDocumentMoniker": "mini\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Program.cs",
+              "RelativeToolTip": "mini\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAewBUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:26:46.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentSubmitDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Models\\StudentClassroom\\StudentSubmitDto.cs",
+              "RelativeDocumentMoniker": "mini\\Models\\StudentClassroom\\StudentSubmitDto.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Models\\StudentClassroom\\StudentSubmitDto.cs",
+              "RelativeToolTip": "mini\\Models\\StudentClassroom\\StudentSubmitDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:02:28.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Pages\\Classroom\\Create.cshtml",
+              "RelativeDocumentMoniker": "mini\\Pages\\Classroom\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Pages\\Classroom\\Create.cshtml",
+              "RelativeToolTip": "mini\\Pages\\Classroom\\Create.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAIBJwDYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T16:43:29.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateClassroomDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Models\\Classroom\\CreateClassroomDto.cs",
+              "RelativeDocumentMoniker": "mini\\Models\\Classroom\\CreateClassroomDto.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Models\\Classroom\\CreateClassroomDto.cs",
+              "RelativeToolTip": "mini\\Models\\Classroom\\CreateClassroomDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:42:53.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClassroomVm.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Pages\\Classroom\\Models\\ClassroomVm.cs",
+              "RelativeDocumentMoniker": "mini\\Pages\\Classroom\\Models\\ClassroomVm.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Pages\\Classroom\\Models\\ClassroomVm.cs",
+              "RelativeToolTip": "mini\\Pages\\Classroom\\Models\\ClassroomVm.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA6wBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:43:21.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ClassroomFilterDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Models\\Classroom\\ClassroomFilterDto.cs",
+              "RelativeDocumentMoniker": "mini\\Models\\Classroom\\ClassroomFilterDto.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Models\\Classroom\\ClassroomFilterDto.cs",
+              "RelativeToolTip": "mini\\Models\\Classroom\\ClassroomFilterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:43:09.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddMemberDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Models\\Classroom\\AddMemberDto.cs",
+              "RelativeDocumentMoniker": "mini\\Models\\Classroom\\AddMemberDto.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Models\\Classroom\\AddMemberDto.cs",
+              "RelativeToolTip": "mini\\Models\\Classroom\\AddMemberDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:42:45.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LessonViewDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Models\\Classroom\\LessonViewDto.cs",
+              "RelativeDocumentMoniker": "mini\\Models\\Classroom\\LessonViewDto.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\mini\\mini\\Models\\Classroom\\LessonViewDto.cs",
+              "RelativeToolTip": "mini\\Models\\Classroom\\LessonViewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:43:04.851Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 85,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
