@@ -10,9 +10,8 @@ using System.Threading.Tasks;
 using System.Collections.Generic;
 using System.Linq;
 using System;
-
 using LmsMini.Application.DTOs.Classroom;
-using ClassroomDashboardItemDto = LmsMini.WebApp.ApiClients.Dto.ClassroomDashboardItemDto;
+using LmsMini.WebApp.ApiClients.Dto.Classroom;
 
 namespace LmsMini.WebApp.Pages.Admin
 {

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LmsMini.WebApp.ApiClients")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ec69c7c0539eccb8903211d8d9cb8d4b93b0051")]
 [assembly: System.Reflection.AssemblyProductAttribute("LmsMini.WebApp.ApiClients")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LmsMini.WebApp.ApiClients")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

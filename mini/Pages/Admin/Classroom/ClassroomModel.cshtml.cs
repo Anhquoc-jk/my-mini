@@ -8,8 +8,8 @@ using System.ComponentModel.DataAnnotations;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using System.Linq;
+using LmsMini.WebApp.ApiClients.Dto.Classroom;
 
-using ClassroomDashboardItemDto = LmsMini.WebApp.ApiClients.Dto.ClassroomDashboardItemDto;
 
 [Authorize(Roles = "Staff,Admin,Lecturer")]
 public class ClassroomModel : PageModel

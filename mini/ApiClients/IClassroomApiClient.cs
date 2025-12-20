@@ -1,5 +1,6 @@
 ﻿// LmsMini.WebApp/ApiClients/IClassroomApiClient.cs
-
+using LmsMini.WebApp.ApiClients.Dto.Classroom;
+using LmsMini.WebApp.ApiClients.Dto.Lesson;
 using LmsMini.Application.DTOs.Classroom;
 using LmsMini.WebApp.ApiClients.Dto;
 using System.Collections.Generic;

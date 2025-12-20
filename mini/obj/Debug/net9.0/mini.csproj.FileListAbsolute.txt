@@ -552,3 +552,4 @@ C:\Users\HP\source\repos\mini\mini\obj\Debug\net9.0\refint\LmsMini.WebApp.ApiCli
 C:\Users\HP\source\repos\mini\mini\obj\Debug\net9.0\LmsMini.WebApp.ApiClients.pdb
 C:\Users\HP\source\repos\mini\mini\obj\Debug\net9.0\mini.genruntimeconfig.cache
 C:\Users\HP\source\repos\mini\mini\obj\Debug\net9.0\ref\LmsMini.WebApp.ApiClients.dll
+C:\Users\HP\source\repos\mini\mini\obj\Debug\net9.0\mini.sourcelink.json
